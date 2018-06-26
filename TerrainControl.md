@@ -1,5 +1,13 @@
 This page provides a short overview of the height settings of TerrainControl, and their corresponding setting in Dough. Not all features of TerrainControl have been ported over yet. Especially the absence of `SmoothRadius` and `CustomHeightControl` is annoying.
 
+## World settings
+
+`FractureHorizontal`: replaced by `coordinate_scale`. If `FractureHorizontal` is negative, then `coordinate_scale = 684.412 / (1 - FractureHorizontal)`, else `coordinate_scale = 684.412 * (1 + FractureHorizontal)`.
+
+`FractureVertical`: replaced by `height_scale`. If `FractureVertical` is negative, then `height_scale = 684.412 / (1 - FractureVertical)`, else `height_scale = 684.412 * (1 + FractureVertical)`.
+
+`WorldHeightScaleBits` and `WorldHeightCapBits`: removed, no replacement
+
 ## Biome settings
 `MaxAverageHeight` and `MaxAverageDepth`: gone, no replacement
 
