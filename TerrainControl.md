@@ -17,9 +17,9 @@ This page provides a short overview of the height settings of TerrainControl, an
 
 `SmoothRadius`: gone, no replacement
 
-`Volatility1`: replaced by `lower_limit_scale`. If `Volatility1` was negative, then `lower_limit_scale = 512 / (1 - Volatility1)`. Else, `lower_limit_scale = 512 * (1 + Volatility1)`. The old default value was 0, the new default value is 512.
+`Volatility1`: replaced by `lower_limit_scale`. If `Volatility1` was negative, then `lower_limit_scale = 512 * (1 - Volatility1)`. Else, `lower_limit_scale = 512 / (1 + Volatility1)`. The old default value was 0, the new default value is 512.
 
-`Volatility2`: replaced by `upper_limit_scale`. If `Volatility2` was negative, then `upper_limit_scale = 512 / (1 - Volatility2)`. Else, `lower_limit_scale = 512 * (1 + Volatility2)`. The old default value was 0, the new default value is 512.
+`Volatility2`: replaced by `upper_limit_scale`. If `Volatility2` was negative, then `upper_limit_scale = 512 * (1 - Volatility2)`. Else, `lower_limit_scale = 512 / (1 + Volatility2)`. The old default value was 0, the new default value is 512.
 
 `VolatilityWeight1`: replaced by `lower_limit_scale_weight`. Conversion: `lower_limit_scale_weight = (VolatilityWeight1 - 0.5) * 24`. The old default value was 0.5, the new default value is 0.
 
