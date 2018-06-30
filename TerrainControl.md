@@ -1,4 +1,4 @@
-This page provides a short overview of the height settings of TerrainControl, and their corresponding setting in Dough. Not all features of TerrainControl have been ported over yet. Especially the absence of `SmoothRadius` and `CustomHeightControl` is annoying.
+This page provides a short overview of the height settings of TerrainControl, and their corresponding setting in Dough. Not all features of TerrainControl have been ported over yet. Especially the absence of `SmoothRadius` and `CustomHeightControl` is annoying. No automatic conversion is available.
 
 ## World settings
 
@@ -6,7 +6,7 @@ This page provides a short overview of the height settings of TerrainControl, an
 
 `FractureVertical`: replaced by `height_scale`. If `FractureVertical` is negative, then `height_scale = 684.412 / (1 - FractureVertical)`, else `height_scale = 684.412 * (1 + FractureVertical)`.
 
-`WorldHeightScaleBits` and `WorldHeightCapBits`: removed, no replacement
+`WorldHeightScaleBits` and `WorldHeightCapBits`: gone, no replacement
 
 ## Biome settings
 `MaxAverageHeight` and `MaxAverageDepth`: gone, no replacement
@@ -25,7 +25,7 @@ This page provides a short overview of the height settings of TerrainControl, an
 
 `VolatilityWeight2`: replaced by `upper_limit_scale_weight`. Conversion: `upper_limit_scale_weight = (0.5 - VolatilityWeight2) * 24`. The old default value was 0.45, the new default value is 1.2.
 
-`DisableBiomeHeight`: gone, but you can set `base_size = 0` for a similar effect.
+`DisableBiomeHeight: false`: gone, but you can set `base_size = 0` for a similar effect.
 
 `CustomHeightControl`: gone, but you can play around with `base_size` for a similar effect.
 
