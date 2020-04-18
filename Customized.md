@@ -9,3 +9,8 @@ dough import {"coordinateScale":684.412,"heightScale":684.412,"lowerLimitScale":
 You'll end up with a configuration file in the `plugins/Dough` folder, which you can then use for one of your worlds.
 
 Note that Dough only controls the terrain shape settings: the ore and structure settings are ignored.
+
+## Examples of Customized codes:
+* [Minecraft Beta Customized](https://www.minecraftforum.net/forums/minecraft-java-edition/seeds/customised-worlds/197244-minecraft-beta-customized-terrain-generator-preset)
+* [Improved vanilla](https://www.reddit.com/r/Minecraft/comments/5uwxpj/i_made_a_customized_world_preset_that_fixes_many/)
+* [Dedicated Minecraft Forum](https://www.minecraftforum.net/forums/minecraft-java-edition/seeds/customised-worlds)
