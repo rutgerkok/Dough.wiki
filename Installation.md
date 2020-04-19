@@ -22,8 +22,8 @@ Please decide first which section your are going to follow. Then, follow all ste
 Done! Remember: Dough will only affect newly generated terrain. If you change any settings, either explore some new terrain, or delete the world folder to start with a new world.
 
 # Installation for servers with Multiverse
-1. Place WorldGeneratorApi.jar in the `./plugins/` folder, if it is not already there.
-2. Place Dough.jar in the `./plugins/` folder.
+1. Place [WorldGeneratorApi.jar](https://github.com/rutgerkok/WorldGeneratorApi/releases) in the `./plugins/` folder, if it is not already there.
+2. Place [Dough.jar](https://github.com/rutgerkok/Dough/releases) in the `./plugins/` folder.
 3. (Re)start the server.
 4. Use `/mv create your_world_name_here normal -g Dough` to create a new world using Dough.
 
@@ -31,7 +31,7 @@ Done! Remember: Dough will only affect newly generated terrain. If you change an
 Done! Remember: Dough will only affect newly generated terrain. If you change any settings, either explore some new terrain, or delete the world folder to start with a new world.
 
 # Installation for servers with another multiworld plugin
-1. Place WorldGeneratorApi.jar in the `./plugins/` folder, if it is not already there.
-2. Place Dough.jar in the `./plugins/` folder.
+1. Place [WorldGeneratorApi.jar](https://github.com/rutgerkok/WorldGeneratorApi/releases) in the `./plugins/` folder, if it is not already there.
+2. Place [Dough.jar](https://github.com/rutgerkok/Dough/releases) in the `./plugins/` folder.
 3. (Re)start the server.
 4. Look up the documentation of your multiworld plugin, and find out how to use a custom terrain generator. Use `Dough` as the name of the custom terrain generator.
