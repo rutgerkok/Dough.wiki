@@ -2,8 +2,8 @@ Please decide first which section your are going to follow. Then, follow all ste
 
 # Installation for servers without a multiworld plugin
 1. Make sure the server is stopped.
-2. Place WorldGeneratorApi.jar in the `./plugins/` folder, if it is not already there.
-3. Place Dough.jar in the `./plugins/` folder.
+2. Place [WorldGeneratorApi.jar](https://github.com/rutgerkok/WorldGeneratorApi/releases) in the `./plugins/` folder, if it is not already there.
+3. Place [Dough.jar](https://github.com/rutgerkok/Dough/releases) in the `./plugins/` folder.
 4. Open up your `./bukkit.yml` file, and add the following lines at the end of the file:
 
    ```yaml
