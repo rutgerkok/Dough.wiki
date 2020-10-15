@@ -1,4 +1,4 @@
-Say you got a settings text for the Customized world type. How do you convert it to a configuration file this plugin understands?
+Say you got a settings text for the [Old Customized](https://minecraft.gamepedia.com/Old_Customized) world type. How do you convert it to a configuration file this plugin understands?
 
 Simple: run `dough import SETTINGS_HERE` on the server console, for example:
 
@@ -10,7 +10,6 @@ You'll end up with a configuration file in the `plugins/Dough` folder, which you
 
 Note that Dough only controls the terrain shape settings: the ore and structure settings are ignored.
 
-## Examples of Customized codes:
-* [Minecraft Beta Customized](https://www.minecraftforum.net/forums/minecraft-java-edition/seeds/customised-worlds/197244-minecraft-beta-customized-terrain-generator-preset)
+## Examples of Old Customized codes:
+* [Minecraft Beta reimplemented as Customized](https://www.minecraftforum.net/forums/minecraft-java-edition/seeds/customised-worlds/197244-minecraft-beta-customized-terrain-generator-preset)
 * [Improved vanilla](https://www.reddit.com/r/Minecraft/comments/5uwxpj/i_made_a_customized_world_preset_that_fixes_many/)
-* [Dedicated Minecraft Forum](https://www.minecraftforum.net/forums/minecraft-java-edition/seeds/customised-worlds)
