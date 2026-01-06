@@ -50,3 +50,35 @@ main_shape:
       amplitudes: DEFAULT
       first_octave: DEFAULT
 ```
+
+## Formulas
+You can adjust the parameter points of the config files. For example, if you want to cool down your world, you can make all the biomes spawn at higher temperatures. So snow biomes will now spawn at default temperatures, moderate biomes at high temperatures, and deserts can't spawn anymore. To do this, use the following formula:
+
+```yml
+main_shape:
+  temperature:
+    formula: f(x) = sum(x, 1)
+```
+
+This adds 1 to the spawning temperature of all biomes.
+
+Within the formula, you *cannot* use common symbols such as +, -, * or /. The parser of the plugin is not advanced enough. Instead, you have to do everything using functions, such as `sum` in the above example. The following functions are available:
+
+* `abs(a)` - absolute number, so -3 becomes 3.
+* `exp(a)` - the exponent, so 4 becomes `e^4`, with `e` being Euler's number.
+* `sign(a)` - results in -1 if `a` is negative, 1 if `a` is positive, and 0 if `a` is zero.
+* `sqrt(a)` - square root of `a`.
+* `square(a)` - `a`-squared, so `a * a`.
+
+* `sum(a, b)` - calculates `a + b`. `add` is an alias of `sum`.
+* `sub(a, b)` - calculates `a - b`.
+* `mul(a, b)` - calculates `a * b`.
+* `div(a, b)`
+* `pow(a, b)`
+* `min(a, b)` - returns the lowest number (closest to negative infinity) of both numbers.
+* `max(a, b)`
+* `mean(a, b)` - returns `(a + b)/2)`
+
+* `clamp(a, low, high)` - if `a` is lower than `low`, `low` is returned. Similar for `high`.
+* `gauss(x, mean, stdev)` - calculates the value of `x` on the bell curve defined by `mean` and `stdev`.
+* `median(a, b, c)` - calculates the middle value of the three inputs, after sorting them.
